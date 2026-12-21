@@ -30,6 +30,10 @@
       <label>Pause while a maximized or fullscreen window covers the desktop</label>
       <default>true</default>
     </entry>
+    <entry name="PauseWhenRecording" type="Bool">
+      <label>Freeze while Spectacle records the screen</label>
+      <default>true</default>
+    </entry>
     <entry name="TargetFps" type="Int">
       <label>Simulation steps per second (animation speed)</label>
       <default>60</default>

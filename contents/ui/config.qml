@@ -18,6 +18,7 @@ ColumnLayout {
     property alias cfg_BatteryFps: batteryFpsBox.value
     property alias cfg_PauseWhenLocked: lockedBox.checked
     property alias cfg_PauseWhenCovered: coveredBox.checked
+    property alias cfg_PauseWhenRecording: recordingBox.checked
     property string cfg_BatteryMode
 
     // Set by Plasma's wallpaper settings page
@@ -212,6 +213,10 @@ ColumnLayout {
             QQC2.CheckBox {
                 id: coveredBox
                 text: i18nd("plasma_wallpaper_com.github.spider19996.substrate", "a maximized or fullscreen window covers the desktop")
+            }
+            QQC2.CheckBox {
+                id: recordingBox
+                text: i18nd("plasma_wallpaper_com.github.spider19996.substrate", "Spectacle is recording the screen (the picture freezes)")
             }
 
             QQC2.Label {

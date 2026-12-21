@@ -1,9 +1,11 @@
 #include "powermonitor.h"
 
+#include <QCoreApplication>
 #include <QDBusConnection>
 #include <QDBusInterface>
 #include <QDBusReply>
 #include <QDBusVariant>
+#include <QFileInfo>
 
 PowerMonitor::PowerMonitor(QObject *parent)
     : QObject(parent)
@@ -22,6 +24,9 @@ PowerMonitor::PowerMonitor(QObject *parent)
                        QStringLiteral("org.freedesktop.DBus.Properties"), QStringLiteral("PropertiesChanged"), this,
                        SLOT(upowerChanged(QString, QVariantMap, QStringList)));
     }
+
+    // On the lock screen itself the wallpaper is what the user sees, so there it never counts as locked
+    if (QFileInfo(QCoreApplication::applicationFilePath()).fileName() == QLatin1String("kscreenlocker_greet")) return;
 
     QDBusConnection session = QDBusConnection::sessionBus();
     if (session.isConnected()) {

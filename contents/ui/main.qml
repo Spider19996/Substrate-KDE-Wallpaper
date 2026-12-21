@@ -16,6 +16,7 @@ WallpaperItem {
     readonly property bool paused: (config.BatteryMode === "pause" && onBattery)
                                    || (config.PauseWhenLocked && PowerMonitor.screenLocked)
                                    || (config.PauseWhenCovered && covered)
+                                   || (config.PauseWhenRecording && recording)
 
     // Frame limit: the lower of the chosen limit and, on battery, the battery limit
     readonly property int frameLimit: {
@@ -57,6 +58,14 @@ WallpaperItem {
     }
 
     // Only built when needed, a missing task manager module just turns the detection off
+    // Spectacle records the screen: the desktop would only slow the recording down, so the picture stays as it is
+    readonly property bool recording: recordingLoader.item ? recordingLoader.item.recording : false
+    Loader {
+        id: recordingLoader
+        active: root.config.PauseWhenRecording
+        source: "RecordingDetector.qml"
+    }
+
     Loader {
         id: coveredLoader
         active: root.config.PauseWhenCovered

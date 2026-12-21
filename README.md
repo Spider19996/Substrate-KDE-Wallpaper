@@ -104,7 +104,7 @@ Right-click the desktop → **Configure Desktop and Wallpaper**. There are three
 **Power**
 
 - **On battery**: keep running, limit the frame rate (30 FPS by default) or pause.
-- **Pause while** the screen is locked, or while a maximized or fullscreen window covers the desktop.
+- **Pause while** the screen is locked, a maximized or fullscreen window covers the desktop, or Spectacle records the screen.
 
 The desktop context menu also has **Next Substrate Theme** and **Restart Substrate Pattern**; both fade the
 current picture out first, like a full one.
