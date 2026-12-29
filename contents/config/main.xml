@@ -27,8 +27,14 @@
       <default>true</default>
     </entry>
     <entry name="PauseWhenCovered" type="Bool">
-      <label>Pause while a maximized or fullscreen window covers the desktop</label>
+      <label>Pause while windows cover the desktop: a maximized or fullscreen one, or CoveredPercent of it</label>
       <default>true</default>
+    </entry>
+    <entry name="CoveredPercent" type="Int">
+      <label>Share of the screen in percent that windows have to cover for PauseWhenCovered</label>
+      <default>90</default>
+      <min>10</min>
+      <max>100</max>
     </entry>
     <entry name="PauseWhenRecording" type="Bool">
       <label>Freeze while Spectacle records the screen</label>

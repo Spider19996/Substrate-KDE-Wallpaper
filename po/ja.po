@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: substrate-wallpaper\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-30 16:41+0100\n"
+"POT-Creation-Date: 2026-12-29 15:34+0100\n"
 "Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -124,6 +124,12 @@ msgstr "選択したテーマをコピー"
 
 msgid "Copy the whole collection"
 msgstr "コレクション全体をコピー"
+
+msgid "Counted for each monitor on its own, all open windows together. A maximized or fullscreen window always counts."
+msgstr "モニターごとに、開いているすべてのウィンドウを合わせて計算します。最大化またはフルスクリーンのウィンドウは常に対象になります。"
+
+msgid "Covered from:"
+msgstr "覆われたとみなす割合:"
 
 msgid "Create %1 themes"
 msgstr "%1 個のテーマを作成"
@@ -506,6 +512,9 @@ msgstr "爆発ごとの火花数"
 msgid "Sparks:"
 msgstr "火花:"
 
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr "Spectacle が画面を録画している（映像は静止します）"
+
 msgid "Speed:"
 msgstr "速度:"
 
@@ -581,9 +590,6 @@ msgstr "暖色"
 msgid "White"
 msgstr "白"
 
-msgid "a maximized or fullscreen window covers the desktop"
-msgstr "最大化またはフルスクリーンのウィンドウがデスクトップを覆っている"
-
 msgid "built-in"
 msgstr "組み込み"
 
@@ -611,5 +617,5 @@ msgstr "ここで設定"
 msgid "the screen is locked"
 msgstr "画面がロックされている"
 
-msgid "Spectacle is recording the screen (the picture freezes)"
-msgstr "Spectacle が画面を録画している（映像は静止します）"
+msgid "windows cover the desktop"
+msgstr "ウィンドウがデスクトップを覆っている"

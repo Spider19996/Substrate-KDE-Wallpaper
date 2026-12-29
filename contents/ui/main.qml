@@ -70,6 +70,7 @@ WallpaperItem {
         id: coveredLoader
         active: root.config.PauseWhenCovered
         source: "CoveredDetector.qml"
+        onLoaded: item.threshold = Qt.binding(function () { return root.config.CoveredPercent; })
     }
 
     // Frame rate and resource use overlay, on a dark box so it stays readable on bright themes

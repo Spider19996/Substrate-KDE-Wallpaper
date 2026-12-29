@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: substrate-wallpaper\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-30 16:41+0100\n"
+"POT-Creation-Date: 2026-12-29 15:34+0100\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -124,6 +124,12 @@ msgstr "Copiar el tema seleccionado"
 
 msgid "Copy the whole collection"
 msgstr "Copiar toda la colección"
+
+msgid "Counted for each monitor on its own, all open windows together. A maximized or fullscreen window always counts."
+msgstr "Se cuenta por separado en cada monitor, con todas las ventanas abiertas juntas. Una ventana maximizada o a pantalla completa siempre cuenta."
+
+msgid "Covered from:"
+msgstr "Cubierto a partir de:"
 
 msgid "Create %1 themes"
 msgstr "Crear %1 temas"
@@ -506,6 +512,9 @@ msgstr "Chispas por explosión"
 msgid "Sparks:"
 msgstr "Chispas:"
 
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr "Spectacle está grabando la pantalla (la imagen se congela)"
+
 msgid "Speed:"
 msgstr "Velocidad:"
 
@@ -581,9 +590,6 @@ msgstr "Cálidos"
 msgid "White"
 msgstr "Blanco"
 
-msgid "a maximized or fullscreen window covers the desktop"
-msgstr "una ventana maximizada o a pantalla completa cubre el escritorio"
-
 msgid "built-in"
 msgstr "integrado"
 
@@ -611,5 +617,5 @@ msgstr "definido aquí"
 msgid "the screen is locked"
 msgstr "la pantalla está bloqueada"
 
-msgid "Spectacle is recording the screen (the picture freezes)"
-msgstr "Spectacle está grabando la pantalla (la imagen se congela)"
+msgid "windows cover the desktop"
+msgstr "las ventanas cubren el escritorio"

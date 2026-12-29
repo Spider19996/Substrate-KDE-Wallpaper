@@ -21,8 +21,8 @@ screensaver, written in C++ and Qt Quick. **No browser, no WebEngine and no extr
   change. Live preview, drag and drop, context menus, duplicate, delete, reset.
 - **A theme assistant.** Answer a few questions (background, palette, ...), let the rest be rolled, and create one
   or many themes at once.
-- **Power aware.** Limit the frame rate or pause on battery, while the screen is locked, or while a maximized or
-  fullscreen window covers the desktop.
+- **Power aware.** Limit the frame rate or pause on battery, while the screen is locked, or while windows
+  cover the desktop.
 - **Several themes at once.** Tick whole collections and single themes; they take turns.
 
 ## Requirements
@@ -104,7 +104,9 @@ Right-click the desktop → **Configure Desktop and Wallpaper**. There are three
 **Power**
 
 - **On battery**: keep running, limit the frame rate (30 FPS by default) or pause.
-- **Pause while** the screen is locked, a maximized or fullscreen window covers the desktop, or Spectacle records the screen.
+- **Pause while** the screen is locked, windows cover the desktop, or Spectacle records the screen. A maximized or
+  fullscreen window always counts as covering; otherwise the open windows together have to cover the set share of the
+  monitor (90 % by default). Every monitor is checked on its own.
 
 The desktop context menu also has **Next Substrate Theme** and **Restart Substrate Pattern**; both fade the
 current picture out first, like a full one.

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: substrate-wallpaper\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-30 16:41+0100\n"
+"POT-Creation-Date: 2026-12-29 15:34+0100\n"
 "Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -124,6 +124,12 @@ msgstr "复制所选主题"
 
 msgid "Copy the whole collection"
 msgstr "复制整个集合"
+
+msgid "Counted for each monitor on its own, all open windows together. A maximized or fullscreen window always counts."
+msgstr "每个显示器单独计算，所有打开的窗口合并计算。最大化或全屏窗口始终算作覆盖。"
+
+msgid "Covered from:"
+msgstr "覆盖比例达到:"
 
 msgid "Create %1 themes"
 msgstr "创建 %1 个主题"
@@ -506,6 +512,9 @@ msgstr "每次爆炸的火花数"
 msgid "Sparks:"
 msgstr "火花："
 
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr "Spectacle 正在录制屏幕（画面会冻结）"
+
 msgid "Speed:"
 msgstr "速度："
 
@@ -581,9 +590,6 @@ msgstr "暖色"
 msgid "White"
 msgstr "白色"
 
-msgid "a maximized or fullscreen window covers the desktop"
-msgstr "最大化或全屏窗口覆盖了桌面"
-
 msgid "built-in"
 msgstr "内置"
 
@@ -611,5 +617,5 @@ msgstr "在此设置"
 msgid "the screen is locked"
 msgstr "屏幕已锁定"
 
-msgid "Spectacle is recording the screen (the picture freezes)"
-msgstr "Spectacle 正在录制屏幕（画面会冻结）"
+msgid "windows cover the desktop"
+msgstr "窗口覆盖了桌面"

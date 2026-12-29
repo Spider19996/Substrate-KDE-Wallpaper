@@ -18,6 +18,7 @@ ColumnLayout {
     property alias cfg_BatteryFps: batteryFpsBox.value
     property alias cfg_PauseWhenLocked: lockedBox.checked
     property alias cfg_PauseWhenCovered: coveredBox.checked
+    property alias cfg_CoveredPercent: coveredPercentBox.value
     property alias cfg_PauseWhenRecording: recordingBox.checked
     property string cfg_BatteryMode
 
@@ -212,8 +213,37 @@ ColumnLayout {
 
             QQC2.CheckBox {
                 id: coveredBox
-                text: i18nd("plasma_wallpaper_com.github.spider19996.substrate", "a maximized or fullscreen window covers the desktop")
+                text: i18nd("plasma_wallpaper_com.github.spider19996.substrate", "windows cover the desktop")
             }
+
+            RowLayout {
+                enabled: coveredBox.checked
+                spacing: Kirigami.Units.smallSpacing
+
+                QQC2.Label {
+                    leftPadding: Kirigami.Units.gridUnit * 1.5
+                    text: i18nd("plasma_wallpaper_com.github.spider19996.substrate", "Covered from:")
+                }
+                QQC2.SpinBox {
+                    id: coveredPercentBox
+                    from: 10
+                    to: 100
+                    stepSize: 5
+                    editable: true
+                    textFromValue: function (value) { return value + " %"; }
+                    valueFromText: function (text) { return Math.max(10, Math.min(100, parseInt(text) || 90)); }
+                }
+            }
+
+            QQC2.Label {
+                leftPadding: Kirigami.Units.gridUnit * 1.5
+                text: i18nd("plasma_wallpaper_com.github.spider19996.substrate", "Counted for each monitor on its own, all open windows together. A maximized or fullscreen window always counts.")
+                font: Kirigami.Theme.smallFont
+                opacity: 0.7
+                wrapMode: Text.WordWrap
+                Layout.maximumWidth: Kirigami.Units.gridUnit * 26
+            }
+
             QQC2.CheckBox {
                 id: recordingBox
                 text: i18nd("plasma_wallpaper_com.github.spider19996.substrate", "Spectacle is recording the screen (the picture freezes)")

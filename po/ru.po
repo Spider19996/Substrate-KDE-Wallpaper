@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: substrate-wallpaper\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-30 16:41+0100\n"
+"POT-Creation-Date: 2026-12-29 15:34+0100\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -124,6 +124,12 @@ msgstr "Копировать выбранную тему"
 
 msgid "Copy the whole collection"
 msgstr "Копировать всю коллекцию"
+
+msgid "Counted for each monitor on its own, all open windows together. A maximized or fullscreen window always counts."
+msgstr "Считается отдельно для каждого монитора, все открытые окна вместе. Развёрнутое или полноэкранное окно учитывается всегда."
+
+msgid "Covered from:"
+msgstr "Закрыт начиная с:"
 
 msgid "Create %1 themes"
 msgstr "Создать тем: %1"
@@ -506,6 +512,9 @@ msgstr "Искр на взрыв"
 msgid "Sparks:"
 msgstr "Искры:"
 
+msgid "Spectacle is recording the screen (the picture freezes)"
+msgstr "Spectacle записывает экран (изображение замирает)"
+
 msgid "Speed:"
 msgstr "Скорость:"
 
@@ -581,9 +590,6 @@ msgstr "Тёплые"
 msgid "White"
 msgstr "Белый"
 
-msgid "a maximized or fullscreen window covers the desktop"
-msgstr "окно развёрнуто или показано на весь экран поверх рабочего стола"
-
 msgid "built-in"
 msgstr "встроенная"
 
@@ -611,5 +617,5 @@ msgstr "задано здесь"
 msgid "the screen is locked"
 msgstr "экран заблокирован"
 
-msgid "Spectacle is recording the screen (the picture freezes)"
-msgstr "Spectacle записывает экран (изображение замирает)"
+msgid "windows cover the desktop"
+msgstr "окна закрывают рабочий стол"
